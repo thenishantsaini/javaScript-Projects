@@ -1,0 +1,28 @@
+# Random Color Changer 
+
+A simple beginner-friendly JavaScript project that generates a random color when the user clicks a button.
+
+## Features
+- Changes div background color on button click.
+- Generates random colors dynamically.
+- Uses JavaScript Event Listeners.
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+
+## Concepts Learned
+- DOM Manipulation
+- Event Listeners
+- Click Events
+- Random Number Generation
+- RGB Color Values
+
+## How to Run
+1. Clone this repository.
+2. Open `index.html` in your browser.
+3. Click the button to generate random colors.
+
+## Learning Purpose
+Created as part of my JavaScript learning journey.
