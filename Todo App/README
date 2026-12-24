@@ -1,15 +1,22 @@
-A simple Todo List application built using HTML, CSS, and JavaScript as part of my JavaScript learning journey.
+# Todo App
+
+A simple Todo List application built using **HTML, CSS, and JavaScript** as part of my JavaScript learning journey.
 
 This project helped me understand DOM manipulation, event listeners, event bubbling, and event delegation.
 
-Features
+## Features
 
-Add new tasks using the input field.
+- Add new tasks using the input field.
+- Delete tasks by clicking the Delete button.
+- Dynamically create HTML elements using JavaScript.
+- Automatically clear the input field after adding a task.
+- Simple and clean user interface.
 
-Delete tasks by clicking the Delete button.
+## Technologies Used
 
-Dynamically create HTML elements using JavaScript.
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
 
-Automatically clear the input field after adding a task.
 
-Simple and clean user interface.
+This is one of my small projects while learning JavaScript.
